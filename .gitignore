@@ -12,3 +12,14 @@ evidence/
 lab-ci-failure.log
 .lab-ci-proof
 __pycache__/
+
+# Keep secrets and build output out of Git
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+.venv/
+node_modules/
+Thumbs.db
