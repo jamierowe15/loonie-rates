@@ -1,6 +1,6 @@
 # How this lab maps to the job posting
 
-TD Mobile Software Engineer I (iOS), req. R_1520654. This is the second of my iOS labs;
+Mobile Software Engineer I (iOS). This is the second of my iOS labs;
 [Maple Wallet](https://github.com/jamierowe15/maple-wallet) is the first.
 
 | Posting requirement | Evidence here |
