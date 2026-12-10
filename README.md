@@ -92,6 +92,21 @@ Rates: [Bank of Canada](https://www.bankofcanada.ca/rates/exchange/), used under
 
 </div>
 
+<!-- polish:diagram -->
+## 🏗️ Architecture diagram
+
+```mermaid
+flowchart LR
+  VAL[("Bank of Canada Valet API")] --> KIT["RatesKit package: client + parsing"]
+  KIT --> STORE["RatesStore + offline cache"]
+  STORE --> VM["View models"]
+  COORD["AppCoordinator"] --> LIST["Rates list - UIKit diffable"]
+  VM --> LIST
+  VM --> DET["Detail + Swift Charts"]
+  VM --> CONV["Two-way converter"]
+  L10N["English + French"] -.-> LIST
+```
+
 <!-- polish:roadmap -->
 ## 🗺️ Roadmap
 
